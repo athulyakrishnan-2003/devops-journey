@@ -1,0 +1,16 @@
+DEVOPS JOURNEY
+
+Started learning DevOps.
+
+Current skills:
+- Linux
+- Networking
+- AWS
+
+Learning:
+- Git
+- Docker
+- Jenkins
+- Terraform
+- Ansible
+- Kubernetes
